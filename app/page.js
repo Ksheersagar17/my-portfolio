@@ -1,14 +1,31 @@
 
-const skills = [
-  "Python",
-  "C++",
-  "Backend Development",
-  "AI / ML",
-  "Agentic AI",
-  "SCADA / PDC",
-  "Jira",
-  "Confluence",
+
+const skillGroups = [
+  {
+    title: "Programming Languages",
+    skills: ["Python", "C++"],
+  },
+  {
+    title: "Databases",
+    skills: ["MySQL", "PostgreSQL"],
+  },
+  {
+    title: "AI & Machine Learning",
+    skills: [
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+    ],
+  },
+  {
+    title: "Tools & Industrial Software",
+    skills: ["SCADA", "PDC", "Jira", "Confluence"],
+  },
 ];
+
 
 export default function Home() {
   return (
@@ -20,10 +37,12 @@ export default function Home() {
 
         <div className="nav-links">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
-        </div>
+          </div>
 
         <a href="#contact" className="nav-button">
           Let's Connect ↗
@@ -37,23 +56,24 @@ export default function Home() {
             BACKEND DEVELOPMENT · AI
           </div>
 
-          <p className="hero-intro">Hello, I'm</p>
+          
+<p className="hero-intro">Hello, I'm Ksheersagar.</p>
 
-          <h1>
-            A Developer
-            <br />
-            Building <span>Intelligent</span>
-            <br />
-            Solutions.
-          </h1>
+<h1>
+  Software Engineer
+  <br />
+  Focused on <span>Backend & AI.</span>
+</h1>
 
-          <p className="hero-description">
-            An engineer interested in building scalable backend
-            systems and intelligent applications. Currently
-            working with enterprise software systems and
-            exploring the intersection of backend engineering
-            and AI.
-          </p>
+
+          
+<p className="hero-description">
+  Associate Engineer at L&T with a background in Computer
+  Science and AI & ML. Interested in building reliable
+  backend systems and AI-powered applications, with
+  experience supporting enterprise SCADA and PDC software.
+</p>
+
 
           <div className="hero-actions">
             <a href="#projects" className="primary-button">
@@ -65,11 +85,21 @@ export default function Home() {
             </a>
           </div>
 
-          <div className="social-links">
-            <a href="#contact">GitHub ↗</a>
-            <a href="#contact">LinkedIn ↗</a>
-            <a href="#contact">Email ↗</a>
-          </div>
+          
+<div className="social-links">
+  <a href="https://github.com/Ksheersagar17" target="_blank" rel="noreferrer">
+    GitHub ↗
+  </a>
+
+  <a href="https://www.linkedin.com/in/ksheersagar-s-nair/" target="_blank" rel="noreferrer">
+    LinkedIn ↗
+  </a>
+
+  <a href="mailto:kssnair25@gmail.com">
+    Email ↗
+  </a>
+</div>
+
         </div>
 
         <div className="hero-visual">
@@ -88,7 +118,7 @@ export default function Home() {
             <div className="code-content">
               <p><span className="code-purple">class</span> Developer:</p>
               <p className="indent">
-                name = <span className="code-green">"Engineer"</span>
+                name = <span className="code-green">"Ksheersagar"</span>
               </p>
               <p className="indent">
                 focus = <span className="code-green">"Backend & AI"</span>
@@ -112,47 +142,264 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="skills-preview" id="skills">
-        <p>TECHNOLOGIES & AREAS OF INTEREST</p>
+     
+<section className="skills-preview" id="skills">
+  <p>TECHNICAL SKILLS & TECHNOLOGIES</p>
+
+  <div className="skills-grid">
+    {skillGroups.map((group) => (
+      <div className="skill-group" key={group.title}>
+        <h3>{group.title}</h3>
 
         <div className="skill-list">
-          {skills.map((skill) => (
+          {group.skills.map((skill) => (
             <span key={skill} className="skill-tag">
               {skill}
             </span>
           ))}
         </div>
-      </section>
+      </div>
+    ))}
+  </div>
+</section>
 
-      <section className="about-section" id="about">
-        <p className="section-label">01 / ABOUT ME</p>
 
-        <h2>
-          Engineering experience.
-          <br />
-          <span>Curiosity for what's next.</span>
-        </h2>
+<section className="experience-section" id="experience">
+  <p className="section-label">02 / PROFESSIONAL EXPERIENCE</p>
+
+  <div className="experience-card">
+    <div className="experience-header">
+      <div>
+        <h3>Associate Engineer</h3>
+        <p className="company-name">Larsen & Toubro · Digital Energy Solutions</p>
+      </div>
+      <span className="experience-period">JUL 2025 — PRESENT</span>
+    </div>
+
+    <p className="experience-description">
+      Working in the Global Product Support team, supporting
+      enterprise SCADA and PDC software solutions across client
+      environments.
+    </p>
+
+    <ul className="experience-points">
+      <li>
+        Provide remote and on-site technical support for SCADA
+        and PDC software deployments.
+      </li>
+      <li>
+        Troubleshoot software issues and coordinate resolutions
+        to minimize operational downtime.
+      </li>
+      <li>
+        Use Jira and Confluence for incident tracking,
+        documentation and knowledge management.
+      </li>
+      <li>
+        Explore AI-assisted and agent-based approaches to
+        improve industrial software usability.
+      </li>
+    </ul>
+
+    <div className="experience-tags">
+      <span>SCADA</span>
+      <span>PDC</span>
+      <span>Jira</span>
+      <span>Confluence</span>
+      <span>Technical Support</span>
+    </div>
+  </div>
+</section>
+
+<section className="education-section" id="education">
+  <p className="section-label">03 / EDUCATION</p>
+
+  <div className="education-card">
+    <div className="education-header">
+      <div>
+        <h3>B.Tech — Computer Science and Engineering</h3>
+        <p className="education-specialization">
+          Specialization in Artificial Intelligence & Machine Learning
+        </p>
+      </div>
+
+      <span className="education-period">DEC 2021 — MAY 2025</span>
+    </div>
+
+    <p className="education-institution">
+      National Institute of Technology Puducherry
+    </p>
+
+    <div className="education-details">
+      <span>CGPA: 6.59</span>
+      <span>Undergraduate Degree</span>
+    </div>
+  </div>
+
+  <div className="education-card school-card">
+    <div className="education-header">
+      <div>
+        <h3>Higher Secondary Education</h3>
+        <p className="education-specialization">
+          Indian School Al Maabela · Muscat, Oman
+        </p>
+      </div>
+
+      <span className="education-period">2021</span>
+    </div>
+
+    <div className="education-details">
+      <span>88.2%</span>
+    </div>
+  </div>
+
+  <div className="education-card school-card">
+    <div className="education-header">
+      <div>
+        <h3>Secondary Education</h3>
+        <p className="education-specialization">
+          Indian School Al Maabela · Muscat, Oman
+        </p>
+      </div>
+
+      <span className="education-period">2019</span>
+    </div>
+
+    <div className="education-details">
+      <span>86%</span>
+    </div>
+  </div>
+</section>
+
+
+      <section className="projects-section" id="projects">
+  <p className="section-label">02 / SELECTED WORK</p>
+
+  <div className="projects-heading">
+    <div>
+      <h2>
+        Research & <span>Projects.</span>
+      </h2>
+      <p>
+        Exploring machine learning, natural language processing
+        and intelligent systems through academic research.
+      </p>
+    </div>
+
+    <span className="project-count">02 PROJECTS</span>
+  </div>
+
+  <div className="projects-grid">
+
+    {/* Project 01 */}
+    <article className="project-card">
+      <div className="project-top">
+        <span className="project-number">01</span>
+        <span className="project-type">RESEARCH PROJECT</span>
+      </div>
+
+      <div className="project-content">
+        <h3>
+          Multimodal Multitemporal Cloud Removal
+          using Deep Learning
+        </h3>
 
         <p>
-          I have a background in Computer Science and Engineering
-          (AI & ML) and professional experience supporting
-          enterprise software products in the digital energy
-          domain. My current focus is developing deeper expertise
-          in backend engineering and AI-powered applications.
+          Developed a hybrid deep learning model for
+          cloud removal in satellite imagery using the
+          SEN12MS-CR-TS dataset.
         </p>
-      </section>
 
-      <section className="placeholder-section" id="projects">
-        <p className="section-label">02 / PROJECTS</p>
-        <h2>Things I'm building.</h2>
-        <p>Project showcases coming soon.</p>
-      </section>
+        <p>
+          Integrated spectral attention, temporal fusion
+          and per-band uncertainty estimation to improve
+          reconstruction quality and prediction reliability.
+        </p>
+      </div>
 
-      <section className="placeholder-section" id="contact">
-        <p className="section-label">03 / CONTACT</p>
-        <h2>Let's build something.</h2>
-        <p>Contact details coming soon.</p>
-      </section>
+      <div className="project-tags">
+        <span>Deep Learning</span>
+        <span>Satellite Imaging</span>
+        <span>Computer Vision</span>
+        <span>Research</span>
+      </div>
+    </article>
+
+    {/* Project 02 */}
+    <article className="project-card">
+      <div className="project-top">
+        <span className="project-number">02</span>
+        <span className="project-type">RESEARCH PROJECT</span>
+      </div>
+
+      <div className="project-content">
+        <h3>Unsolicited Email Filtering</h3>
+
+        <p>
+          Developed an email spam classification system
+          using Natural Language Processing and
+          sentiment analysis.
+        </p>
+
+        <p>
+          Compared Naive Bayes, Support Vector Machine
+          and Random Forest classifiers, identifying
+          Naive Bayes as the best-performing model
+          in the evaluation.
+        </p>
+      </div>
+
+      <div className="project-tags">
+        <span>Python</span>
+        <span>NLP</span>
+        <span>Machine Learning</span>
+        <span>Classification</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+      
+<section className="contact-section" id="contact">
+  <p className="section-label">04 / GET IN TOUCH</p>
+
+  <div className="contact-content">
+    <h2>
+      Have an idea?
+      <br />
+      <span>Let's connect.</span>
+    </h2>
+
+    <p>
+      I'm interested in backend engineering, AI-powered
+      applications and opportunities to build meaningful
+      software. Feel free to reach out.
+    </p>
+
+    <a
+      href="mailto:kssnair25@gmail.com"
+      className="primary-button"
+    >
+      Send Me an Email ↗
+    </a>
+  </div>
+
+  <div className="contact-links">
+    <a href="https://github.com/Ksheersagar17" target="_blank" rel="noreferrer">
+      GitHub ↗
+    </a>
+
+    <a href="https://www.linkedin.com/in/ksheersagar-s-nair/" target="_blank" rel="noreferrer">
+      LinkedIn ↗
+    </a>
+
+    <a href="mailto:kssnair25@gmail.com">
+      Email ↗
+    </a>
+  </div>
+</section>
+
 
       <footer>
         <p>Designed & built with code.</p>

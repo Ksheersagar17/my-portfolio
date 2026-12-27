@@ -30,24 +30,44 @@ const skillGroups = [
 export default function Home() {
   return (
     <main>
-      <nav className="navbar">
-        <a href="#" className="logo">
-          KS<span>.</span>
-        </a>
+     
+<nav className="navbar">
+  <a href="#" className="logo">
+    KS<span>.</span>
+  </a>
 
-        <div className="nav-links">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-          </div>
+  <div className="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
 
-        <a href="#contact" className="nav-button">
-          Let's Connect ↗
-        </a>
-      </nav>
+  <a href="#contact" className="nav-button">
+    Let's Connect ↗
+  </a>
+
+  <details className="mobile-menu">
+    <summary aria-label="Open navigation menu">
+      ☰
+    </summary>
+
+    <div className="mobile-menu-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </details>
+</nav>
+
 
       <section className="hero">
         <div className="hero-content">
@@ -69,9 +89,10 @@ export default function Home() {
           
 <p className="hero-description">
   Associate Engineer at L&T with a background in Computer
-  Science and AI & ML. Interested in building reliable
-  backend systems and AI-powered applications, with
-  experience supporting enterprise SCADA and PDC software.
+  Science and AI & ML. Experienced in enterprise software
+  systems, database management, and system integration.
+  Passionate about building scalable backend systems and
+  intelligent AI-powered applications.
 </p>
 
 
@@ -79,6 +100,12 @@ export default function Home() {
             <a href="#projects" className="primary-button">
               Explore My Work ↗
             </a>
+          <a href="/resume.pdf"
+          download="Ksheersagar_S_Nair_Resume.pdf"
+          className="secondary-button"
+          >
+          Download Resume ↓
+          </a>  
 
             <a href="#about" className="secondary-button">
               More About Me
@@ -177,29 +204,31 @@ export default function Home() {
     </div>
 
     <p className="experience-description">
-      Working in the Global Product Support team, supporting
-      enterprise SCADA and PDC software solutions across client
-      environments.
-    </p>
+  Associate Engineer in the Renewable Technology Domestic team,
+  delivering technical support for enterprise SCADA and PDC
+  software solutions across client environments.
+</p>
 
-    <ul className="experience-points">
-      <li>
-        Provide remote and on-site technical support for SCADA
-        and PDC software deployments.
-      </li>
-      <li>
-        Troubleshoot software issues and coordinate resolutions
-        to minimize operational downtime.
-      </li>
-      <li>
-        Use Jira and Confluence for incident tracking,
-        documentation and knowledge management.
-      </li>
-      <li>
-        Explore AI-assisted and agent-based approaches to
-        improve industrial software usability.
-      </li>
-    </ul>
+<ul className="experience-points">
+  <li>
+    Deliver remote and on-site technical support for SCADA
+    and PDC software deployments across client environments.
+  </li>
+  <li>
+    Diagnose application issues, investigate data
+    synchronization problems, and coordinate resolutions
+    to minimize operational downtime.
+  </li>
+  <li>
+    Manage incident tracking, technical documentation,
+    and knowledge sharing using Jira and Confluence.
+  </li>
+  <li>
+    Explore AI-assisted and agent-based solutions to
+    streamline support workflows and enhance industrial
+    software usability.
+  </li>
+</ul>
 
     <div className="experience-tags">
       <span>SCADA</span>
@@ -240,9 +269,9 @@ export default function Home() {
     <div className="education-header">
       <div>
         <h3>Higher Secondary Education</h3>
-        <p className="education-specialization">
-          Indian School Al Maabela · Muscat, Oman
-        </p>
+        <p className="education-institution">
+  Indian School Al Maabela · Muscat, Oman
+</p>
       </div>
 
       <span className="education-period">2021</span>
@@ -257,9 +286,9 @@ export default function Home() {
     <div className="education-header">
       <div>
         <h3>Secondary Education</h3>
-        <p className="education-specialization">
-          Indian School Al Maabela · Muscat, Oman
-        </p>
+        <p className="education-institution">
+  Indian School Al Maabela · Muscat, Oman
+</p>
       </div>
 
       <span className="education-period">2019</span>
@@ -270,6 +299,29 @@ export default function Home() {
     </div>
   </div>
 </section>
+
+
+<section className="certifications-section" id="certifications">
+  <p className="section-label">04 / CERTIFICATIONS</p>
+
+  <div className="certifications-grid">
+    <div className="certification-card">
+      <h3>The Complete Python Bootcamp from Zero to Hero in Python</h3>
+      <p>Udemy</p>
+    </div>
+
+    <div className="certification-card">
+      <h3>Application Security Course</h3>
+      <p>Great Learning</p>
+    </div>
+
+    <div className="certification-card">
+      <h3>Python for Data Science and Machine Learning Bootcamp</h3>
+      <p>Udemy</p>
+    </div>
+  </div>
+</section>
+
 
 
       <section className="projects-section" id="projects">

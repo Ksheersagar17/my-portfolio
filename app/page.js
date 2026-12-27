@@ -171,7 +171,7 @@ export default function Home() {
 
      
 <section className="skills-preview" id="skills">
-  <p>TECHNICAL SKILLS & TECHNOLOGIES</p>
+  <p>02 / TECHNICAL SKILLS & TECHNOLOGIES</p>
 
   <div className="skills-grid">
     {skillGroups.map((group) => (
@@ -192,7 +192,7 @@ export default function Home() {
 
 
 <section className="experience-section" id="experience">
-  <p className="section-label">02 / PROFESSIONAL EXPERIENCE</p>
+  <p className="section-label">03 / PROFESSIONAL EXPERIENCE</p>
 
   <div className="experience-card">
     <div className="experience-header">
@@ -241,7 +241,7 @@ export default function Home() {
 </section>
 
 <section className="education-section" id="education">
-  <p className="section-label">03 / EDUCATION</p>
+  <p className="section-label">04 / EDUCATION</p>
 
   <div className="education-card">
     <div className="education-header">
@@ -302,7 +302,7 @@ export default function Home() {
 
 
 <section className="certifications-section" id="certifications">
-  <p className="section-label">04 / CERTIFICATIONS</p>
+  <p className="section-label">05 / CERTIFICATIONS</p>
 
   <div className="certifications-grid">
     <div className="certification-card">
@@ -325,7 +325,7 @@ export default function Home() {
 
 
       <section className="projects-section" id="projects">
-  <p className="section-label">02 / SELECTED WORK</p>
+  <p className="section-label">06 / SELECTED WORK</p>
 
   <div className="projects-heading">
     <div>
@@ -414,7 +414,7 @@ export default function Home() {
 
       
 <section className="contact-section" id="contact">
-  <p className="section-label">04 / GET IN TOUCH</p>
+  <p className="section-label">07 / GET IN TOUCH</p>
 
   <div className="contact-content">
     <h2>
